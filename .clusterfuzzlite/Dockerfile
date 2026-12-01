@@ -8,7 +8,7 @@
 # build tooling (compile_python_fuzzer and friends) assumes it, this build
 # never runs as a long-lived service, and the image is never published
 # anywhere -- it exists for the minutes this job runs and is discarded after.
-FROM gcr.io/oss-fuzz-base/base-builder-python@sha256:6b2b3a7e4a2da50de47f94925cffbe34747e1aae4f33d7f07ba6c681dd648b23
+FROM gcr.io/oss-fuzz-base/base-builder-python@sha256:febf673cdf02b4bce82d4fcc62e3fefcb3a8699e120f89ed65337a7c47782daa
 
 # Hashed rather than a bare version pin (.clusterfuzzlite/requirements.in,
 # regenerate with the same `pip-compile --generate-hashes` invocation
